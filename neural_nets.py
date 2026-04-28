@@ -1,5 +1,5 @@
 """
-CogSci 131 NeuralNetsSpring 26.
+CogSci 131 Neural Nets, Spring 26
 
 1. Train a neural network to minimize cost, plot cost vs iteration, and compare predictions to real data
 2. Replace sigmoid with ReLU, test different architectures, and compare convergence and performance
