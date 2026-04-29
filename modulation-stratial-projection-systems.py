@@ -1,4 +1,4 @@
-#Synpatic modulation of dendrities 
+# Modulation of striatal projection systems by dopamine (toy rate model)
 
 import numpy as np
 import matplotlib.pyplot as plt
